@@ -5,6 +5,7 @@
 - [Screen Size Map](https://www.screensizemap.com/)
 - [WinDirStat](https://windirstat.net)
 - [Bottleneck Calculator](https://pc-builds.com/fr/bottleneck-calculator/)
+- [BottleneckPC](https://bottleneckpc.com/bottleneck-checker)
 
 ## Repair
 - [:star: :wrench: TestDisk](https://www.cgsecurity.org/wiki/TestDisk_Etape_par_Etape)
